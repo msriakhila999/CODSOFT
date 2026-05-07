@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Tic-Tac-Toe</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="particles" id="particles"></div>
+    
+    <div class="container">
+        <header>
+            <h1 class="title">TIC <span class="neon-pink">TAC</span> <span class="neon-blue">TOE</span></h1>
+            <div class="turn-indicator">
+                <span id="turn-text">Player <span class="neon-pink">X</span>'s Turn</span>
+            </div>
+            <div class="controls mode-selection">
+                <button id="pvp-btn" class="mode-btn">Player vs Player</button>
+                <button id="pva-btn" class="mode-btn">Play vs AI</button>
+            </div>
+        </header>
+
+        <div class="board-container">
+            <div class="board-overlay" id="board-overlay">
+                <span>Select Game Mode</span>
+            </div>
+            <div class="board" id="board">
+                <svg id="winning-line-svg">
+                    <line id="win-line" x1="0" y1="0" x2="0" y2="0" stroke-width="10" stroke-linecap="round" />
+                </svg>
+                <div class="cell" data-index="0"></div>
+                <div class="cell" data-index="1"></div>
+                <div class="cell" data-index="2"></div>
+                <div class="cell" data-index="3"></div>
+                <div class="cell" data-index="4"></div>
+                <div class="cell" data-index="5"></div>
+                <div class="cell" data-index="6"></div>
+                <div class="cell" data-index="7"></div>
+                <div class="cell" data-index="8"></div>
+            </div>
+        </div>
+
+        <footer>
+            <button id="restart-btn" class="glow-btn">Restart Game</button>
+        </footer>
+    </div>
+
+    <div class="modal-overlay" id="result-modal">
+        <div class="modal-content glass-effect">
+            <h2 id="result-message">Player X Wins!</h2>
+            <button id="modal-restart-btn" class="glow-btn">Play Again</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

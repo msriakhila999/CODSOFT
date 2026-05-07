@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Recommender | Find What You Love</title>
+    <meta name="description" content="A premium content recommendation system.">
+    <!-- Modern Font: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Shapes -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+    <div class="bg-shape shape-3"></div>
+
+    <!-- Header -->
+    <header class="navbar">
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fa-solid fa-layer-group"></i>
+            </div>
+            <div class="logo-text">
+                <h1>Smart Recommender</h1>
+                <span>Find what you'll love</span>
+            </div>
+        </div>
+        <div class="search-container">
+            <i class="fa-solid fa-search search-icon"></i>
+            <input type="text" id="searchInput" placeholder="Search for movies, tech, games...">
+        </div>
+        <div class="user-actions">
+            <button class="icon-btn" aria-label="Notifications"><i class="fa-regular fa-bell"></i></button>
+            <div class="avatar"><i class="fa-solid fa-user"></i></div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Hero / Preferences Section -->
+        <section class="preferences-section">
+            <div class="section-header">
+                <div>
+                    <h2>What are you into?</h2>
+                    <p class="subtitle">Select your favorite categories to get personalized recommendations.</p>
+                </div>
+                <button id="resetBtn" class="secondary-btn">
+                    <i class="fa-solid fa-rotate-right"></i> Reset
+                </button>
+            </div>
+            <div class="chips-container" id="categoryChips">
+                <!-- Category chips dynamically injected here -->
+            </div>
+        </section>
+
+        <!-- Trending Section -->
+        <section class="trending-section">
+            <div class="section-header">
+                <h2><i class="fa-solid fa-fire text-orange"></i> Trending Now</h2>
+            </div>
+            <div class="trending-grid" id="trendingGrid">
+                <!-- Trending items dynamically injected here -->
+            </div>
+        </section>
+
+        <!-- Main Recommendations -->
+        <section class="recommendations-section">
+            <div class="section-header">
+                <h2>✨ Recommended for You</h2>
+                <div class="sort-container">
+                    <span class="text-sm">Sort by:</span>
+                    <select id="sortSelect" class="sort-select">
+                        <option value="rating">Top Rated</option>
+                        <option value="name">Name (A-Z)</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="grid" id="recommendationsGrid">
+                <!-- Recommended items dynamically injected here -->
+            </div>
+
+            <!-- Empty State -->
+            <div id="emptyState" class="empty-state hidden">
+                <div class="empty-icon"><i class="fa-solid fa-ghost"></i></div>
+                <h3>No recommendations found</h3>
+                <p>We couldn't find anything matching your current filters. Try selecting different categories or clearing your search.</p>
+                <button id="emptyResetBtn" class="primary-btn">Clear All Filters</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
